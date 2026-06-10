@@ -12,13 +12,6 @@ An advanced, real-time AI-driven interview platform designed to simulate realist
 - **Analytics & Insights:** Visual feedback and performance metrics powered by `recharts`.
 - **Database:** MongoDB integration via `mongoose` (with `mongodb-memory-server` for easy testing and development).
 
-## 📸 Screenshots & Demo
-
-*(Add screenshots or GIFs of your application here to show off the UI)*
-
-- **Dashboard:** `![Dashboard](./screenshots/dashboard.png)`
-- **Interview Room:** `![Interview Room](./screenshots/interview.png)`
-- **Performance Analytics:** `![Analytics](./screenshots/analytics.png)`
 
 ## 💻 Tech Stack
 
@@ -40,38 +33,7 @@ An advanced, real-time AI-driven interview platform designed to simulate realist
 - **File Handling:** Multer, PDF-Parse
 - **Auth:** JWT, Bcrypt.js
 
-## 🛠️ Installation & Setup
 
-1. **Clone the repository:**
-   ```bash
-   git clone <your-github-repo-url>
-   cd ai-interview-platform
-   ```
-
-2. **Setup the Backend:**
-   ```bash
-   cd backend
-   npm install
-   ```
-   Create a `.env` file in the `backend` directory and add your environment variables (e.g., `PORT`, `MONGO_URI`, `JWT_SECRET`, `GEMINI_API_KEY`).
-   
-   Start the backend server:
-   ```bash
-   npm run dev
-   ```
-
-3. **Setup the Frontend:**
-   ```bash
-   cd ../frontend
-   npm install
-   ```
-   Start the frontend development server:
-   ```bash
-   npm run dev
-   ```
-
-4. **Open your browser:**
-   Navigate to `http://localhost:5173` (or the port provided by Vite).
 
 ## 🤝 Contributing
 
