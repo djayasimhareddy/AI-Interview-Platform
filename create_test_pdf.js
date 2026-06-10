@@ -1,0 +1,35 @@
+const fs = require('fs');
+const content = `%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 290 >>
+stream
+BT /F1 12 Tf 72 720 Td (John Doe - Software Engineer) Tj 0 -20 Td (Email: john@example.com | Phone: 555-1234) Tj 0 -20 Td (Skills: JavaScript React Node.js Python MongoDB TypeScript) Tj 0 -20 Td (Experience: 3 years Full Stack Development at Tech Corp) Tj 0 -20 Td (Education: BS Computer Science MIT 2020) Tj 0 -20 Td (Projects: Built scalable microservices serving 1M users) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000343 00000 n 
+0000000266 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+685
+%%EOF`;
+fs.writeFileSync('test_resume.pdf', content);
+console.log('PDF created at test_resume.pdf');

@@ -1,0 +1,8 @@
+{
+  "watch": ["*.js", "controllers", "models", "routes", "middleware", "utils", "config"],
+  "ext": "js,json,env",
+  "ignore": ["node_modules", "uploads"],
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
